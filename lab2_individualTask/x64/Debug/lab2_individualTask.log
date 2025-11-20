@@ -1,0 +1,45 @@
+﻿  lab2_individualTask.cpp
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(24,20): warning C4490: override: неправильное использование спецификатора переопределения; "PercentDiscount::ApplyDiscount" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(24,20):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(24,20):
+      Соответствующий базовый метод "IDiscountStrategy::ApplyDiscount" происходит из класса интерфейса (а не класса ref)
+  
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(28,18): warning C4490: override: неправильное использование спецификатора переопределения; "PercentDiscount::CanApply" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(28,18):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(28,18):
+      Соответствующий базовый метод "IDiscountStrategy::CanApply" происходит из класса интерфейса (а не класса ref)
+  
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(44,20): warning C4490: override: неправильное использование спецификатора переопределения; "FixedDiscount::ApplyDiscount" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(44,20):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(44,20):
+      Соответствующий базовый метод "IDiscountStrategy::ApplyDiscount" происходит из класса интерфейса (а не класса ref)
+  
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(48,18): warning C4490: override: неправильное использование спецификатора переопределения; "FixedDiscount::CanApply" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(48,18):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(48,18):
+      Соответствующий базовый метод "IDiscountStrategy::CanApply" происходит из класса интерфейса (а не класса ref)
+  
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(69,20): warning C4490: override: неправильное использование спецификатора переопределения; "ThresholdDiscount::ApplyDiscount" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(69,20):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(69,20):
+      Соответствующий базовый метод "IDiscountStrategy::ApplyDiscount" происходит из класса интерфейса (а не класса ref)
+  
+C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(76,18): warning C4490: override: неправильное использование спецификатора переопределения; "ThresholdDiscount::CanApply" не соответствует методу базового класса-ссылки
+  (компиляция исходного файла "/lab2_individualTask.cpp")
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(76,18):
+      "new" или "override" разрешены только, когда существует соответствующий базовый метод из класса ref
+      C:\Users\Поля\source\repos\lab2_individualTask\lab2_individualTask\lab2_individualTask.cpp(76,18):
+      Соответствующий базовый метод "IDiscountStrategy::CanApply" происходит из класса интерфейса (а не класса ref)
+  
+  AssemblyInfo.obj : обнаружен модуль MSIL; для MSIL последовательная компоновка отключена; выполняется полная компоновка
+  lab2_individualTask.vcxproj -> C:\Users\Поля\source\repos\lab2_individualTask\x64\Debug\lab2_individualTask.exe
